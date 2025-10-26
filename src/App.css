@@ -1,0 +1,637 @@
+/* --- Navbar --- */
+.navbar {
+  display: flex;
+  height: 100px;
+  margin-top: 10px;
+  width: 97%;
+  margin-left: 15px;
+  justify-content: space-between;
+  align-items: center;
+  background-color: rgb(228, 220, 220);
+  border-radius: 10px;
+  color: #1a4ca4;
+  padding-left: 20px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+.school-logo-name {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.school-logo {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+.navbar nav {
+  padding-right: 50px;
+}
+.navbar nav ul {
+  display: flex;
+  align-items: center;
+  list-style: none;
+  gap: 24px;
+}
+.navbar nav ul li {
+  padding: 0 15px;
+  color: grey;
+  font-weight: 600;
+  text-decoration: none;
+}
+.navbar nav ul li a {
+  color: #333;
+  text-decoration: none;
+  transition: color 0.2s;
+  font-size: 1.1rem;
+  border-radius: 4px;
+  padding: 6px 12px;
+}
+.navbar nav ul li a:hover {
+  background: #e3eafc;
+  color: #1a4ca4;
+  cursor: pointer;
+}
+.menu-toggle {
+  display: none;
+  background: none;
+  border: none;
+  font-size: 2rem;
+  cursor: pointer;
+}
+.nav-links {
+  display: flex;
+  gap: 24px;
+  list-style: none;
+}
+.nav-links.open {
+  display: flex;
+  flex-direction: column;
+  position: absolute;
+  top: 80px;
+  right: 20px;
+  background: #fff;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.12);
+  border-radius: 8px;
+  padding: 16px;
+}
+
+/* --- Hero Section --- */
+.hero-section {
+  position: relative;
+  min-height: 400px;
+  background: url('./assests/images/bac-image.png') no-repeat center center/cover;
+  border-radius: 10px;
+  overflow: hidden;
+  margin-top: 20px;
+}
+.hero-overlay {
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(30, 60, 180, 0.5);
+  z-index: 1;
+}
+.hero-content {
+  position: relative;
+  z-index: 2;
+  color: #fff;
+  text-align: center;
+  padding: 80px 20px 40px 20px;
+}
+.hero-content h1 {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 3rem;
+  letter-spacing: 2px;
+  margin-bottom: 1rem;
+}
+.hero-content p {
+  font-size: 1.2rem;
+  padding-top: 20px;
+  margin-bottom: 2rem;
+}
+.button-section {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+.button {
+  background: #1a4ca4;
+  color: #fff;
+  border-radius: 25px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  transition: background 0.2s, color 0.2s;
+  padding: 12px 32px;
+  font-size: 1.1rem;
+  border: none;
+  cursor: pointer;
+  margin: 10px 0;
+}
+.button.secondary {
+  background: #fff;
+  color: #1a4ca4;
+  border: 2px solid #1a4ca4;
+}
+.button:hover {
+  background: #6bb7ff;
+  color: #fff;
+}
+
+/* --- Features Section --- */
+.feature-tab {
+  background: #f9f9f9;
+  border-radius: 10px;
+  margin: 40px 0;
+  box-shadow: 0 2px 16px rgba(0,0,0,0.06);
+  text-align: center;
+  padding: 2rem 1rem;
+}
+.feature-tab h1 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  color: #1a4ca4;
+}
+.feature-tab p {
+  font-size: 1.1rem;
+  margin-bottom: 2rem;
+  color: #444;
+}
+.feature-content {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 32px;
+  justify-content: center;
+  margin-top: 40px;
+}
+.feature-box {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 2px 16px rgba(0,0,0,0.07);
+  padding: 32px 20px;
+  width: 320px;
+  transition: transform 0.2s, box-shadow 0.2s;
+  margin-bottom: 20px;
+}
+.feature-box:hover {
+  transform: translateY(-8px) scale(1.03);
+  box-shadow: 0 4px 24px rgba(0,0,0,0.12);
+  background: #e3eafc;
+}
+.feature-box .icon img {
+  width: 72px;
+  height: 72px;
+  margin-bottom: 16px;
+  background: #e3eafc;
+  border-radius: 12px;
+}
+.feature-box h2 {
+  color: #1a4ca4;
+  margin-bottom: 10px;
+}
+.feature-box p {
+  color: #555;
+}
+
+/* --- About Page --- */
+.about-hero {
+  background: linear-gradient(90deg, #e3eafc 60%, #f9f9f9 100%);
+  border-radius: 10px;
+  text-align: center;
+  padding: 40px 10px 20px 10px;
+  margin-top: 30px;
+}
+.about-hero h1 {
+  font-size: 2.2rem;
+  color: #1a4ca4;
+  margin-bottom: 10px;
+}
+.about-hero p {
+  font-size: 1.1rem;
+  color: #444;
+}
+.main-box {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.07);
+  margin: 30px auto;
+  padding: 32px 20px;
+  max-width: 700px;
+}
+.main-box h2 {
+  color: #1a4ca4;
+  margin-bottom: 10px;
+}
+.main-box p {
+  color: #555;
+  font-size: 1rem;
+}
+.history .main-content h3 {
+  color: #1a4ca4;
+  margin-bottom: 8px;
+}
+.history .main-content p {
+  color: #555;
+  margin-bottom: 10px;
+}
+
+/* --- Team Section --- */
+.team {
+  text-align: center;
+  margin: 40px 0;
+}
+.team h2 {
+  color: #1a4ca4;
+  margin-bottom: 20px;
+}
+.main-teachers {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 32px;
+  justify-content: center;
+}
+.teacher-item {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.07);
+  padding: 24px 16px;
+  width: 220px;
+  margin-bottom: 20px;
+  text-align: center;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.teacher-item:hover {
+  transform: translateY(-6px) scale(1.03);
+  box-shadow: 0 4px 24px rgba(0,0,0,0.12);
+  background: #e3eafc;
+}
+.teacher-item img {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background: #e3eafc;
+  margin-bottom: 12px;
+  object-fit: cover;
+}
+.teacher-item h3 {
+  color: #1a4ca4;
+  margin-bottom: 6px;
+}
+.teacher-item p {
+  color: #555;
+  font-size: 0.95rem;
+  margin-bottom: 6px;
+}
+
+/* --- Admission Section --- */
+.admission {
+  background: #f9f9f9;
+  border-radius: 10px;
+  text-align: center;
+  padding: 40px 10px 30px 10px;
+  margin: 40px 0;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.07);
+}
+.admission h1 {
+  color: #1a4ca4;
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+.admission p {
+  color: #555;
+  font-size: 1.1rem;
+  margin-bottom: 20px;
+}
+.admission button {
+  background: #1a4ca4;
+  color: #fff;
+  border-radius: 25px;
+  padding: 12px 32px;
+  font-size: 1.1rem;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  transition: background 0.2s, color 0.2s;
+}
+.admission button:hover {
+  background: #6bb7ff;
+  color: #fff;
+}
+
+/* --- Footer --- */
+.footer, footer {
+  background: linear-gradient(90deg, #1a4ca4 60%, #6bb7ff 100%);
+  color: #fff;
+  border-radius: 10px;
+  margin-top: 40px;
+  padding: 32px 16px;
+  text-align: center;
+  box-shadow: 0 -2px 8px rgba(0,0,0,0.05);
+}
+.footer .left-section, footer .upper-portion {
+  margin-bottom: 12px;
+}
+.footer .left-section h1, footer .upper-portion h3 {
+  color: #fff;
+  font-size: 1.2rem;
+  margin-bottom: 8px;
+}
+.footer .left-section p, footer .lower-portion p, .footer .bottom-section p {
+  color: #e3eafc;
+  font-size: 1rem;
+  margin-bottom: 6px;
+}
+.footer .right-section, footer .middle-portion {
+  margin-bottom: 12px;
+}
+.footer .right-section img, footer .middle-portion img {
+  width: 36px;
+  height: 36px;
+  margin: 0 8px;
+  filter: grayscale(40%);
+  transition: filter 0.2s;
+}
+.footer .right-section img:hover, footer .middle-portion img:hover {
+  filter: none;
+}
+.footer .bottom-section, footer .lower-portion {
+  font-size: 0.9rem;
+  margin-top: 10px;
+}
+/* --- Admission Modern Section --- */
+.admission-hero {
+  background: linear-gradient(120deg, #1a4ca4 60%, #6bb7ff 100%);
+  color: #fff;
+  border-radius: 12px;
+  padding: 48px 20px 32px 20px;
+  margin: 32px 0;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+  text-align: center;
+}
+.admission-hero h1 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  letter-spacing: 1px;
+}
+.admission-hero h2 {
+  font-size: 1.2rem;
+  font-weight: 400;
+  margin-bottom: 2rem;
+  line-height: 1.6;
+}
+.admission-hero .button.link {
+  margin-top: 20px;
+  padding: 12px 32px;
+  font-size: 1.1rem;
+  border-radius: 25px;
+  background: #fff;
+  color: #1a4ca4;
+  border: 2px solid #1a4ca4;
+  transition: background 0.2s, color 0.2s;
+}
+.admission-hero .button.link:hover {
+  background: #6bb7ff;
+  color: #fff;
+}
+
+/* --- Admission Process Cards --- */
+.admission-process {
+  text-align: center;
+  margin: 40px 0;
+}
+.admission-process h2 {
+  color: #1a4ca4;
+  font-size: 2rem;
+  margin-bottom: 24px;
+}
+.process-cards {
+  display: flex;
+  gap: 32px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+.process-card {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 2px 16px rgba(0,0,0,0.07);
+  padding: 32px 20px;
+  width: 280px;
+  transition: transform 0.2s, box-shadow 0.2s;
+  text-align: center;
+  margin-bottom: 20px;
+}
+.process-card:hover {
+  transform: translateY(-8px) scale(1.03);
+  box-shadow: 0 4px 24px rgba(0,0,0,0.12);
+  background: #e3eafc;
+}
+.process-card img {
+  width: 64px;
+  height: 64px;
+  margin-bottom: 16px;
+  background: #e3eafc;
+  border-radius: 12px;
+}
+.process-card h3 {
+  color: #1a4ca4;
+  margin-bottom: 10px;
+  font-size: 1.2rem;
+}
+.process-card p {
+  color: #555;
+  font-size: 1rem;
+}
+
+/* --- Admission Form --- */
+.admission-form-section {
+  background: #f9f9f9;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.07);
+  margin: 40px auto;
+  padding: 32px 20px;
+  max-width: 600px;
+}
+.admission-form-section h2 {
+  color: #1a4ca4;
+  font-size: 1.6rem;
+  margin-bottom: 24px;
+  text-align: center;
+}
+.admission-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+.admission-form label {
+  font-weight: 600;
+  color: #1a4ca4;
+  margin-bottom: 6px;
+}
+.admission-form input,
+.admission-form textarea {
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  padding: 10px;
+  font-size: 1rem;
+  margin-bottom: 10px;
+  width: 100%;
+  resize: vertical;
+}
+.admission-form textarea {
+  min-height: 60px;
+}
+.form-row {
+  display: flex;
+  gap: 16px;
+}
+.form-row > div {
+  flex: 1;
+}
+.button.submit {
+  background: #1a4ca4;
+  color: #fff;
+  border-radius: 25px;
+  padding: 12px 32px;
+  font-size: 1.1rem;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  transition: background 0.2s, color 0.2s;
+  margin-top: 10px;
+}
+.button.submit:hover {
+  background: #6bb7ff;
+  color: #fff;
+}
+
+
+
+/* --- General Images --- */
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* --- Responsive Styles --- */
+@media (max-width: 1200px) {
+  .feature-content {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+  .feature-box {
+    width: 300px;
+    height: auto;
+  }
+  .hero-content h1 {
+    font-size: 2.2rem;
+  }
+}
+
+@media (max-width: 900px) {
+  .navbar {
+    flex-direction: column;
+    height: auto;
+    padding: 10px 0;
+  }
+  .navbar nav {
+    padding-right: 0;
+  }
+  .hero-section {
+    min-height: 250px;
+  }
+  .hero-content {
+    padding: 40px 10px 20px 10px;
+  }
+  .feature-content {
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+  }
+  .feature-box {
+    width: 90vw;
+    padding: 24px 10px;
+  }
+  .main-teachers {
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+  }
+  .teacher-item {
+    width: 90vw;
+    padding: 16px 8px;
+  }
+  .about-hero, .main-box, .admission {
+    padding: 24px 8px;
+    max-width: 98vw;
+  }
+  .footer, footer {
+    padding: 16px 4px;
+  }
+    .process-cards {
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+  }
+  .admission-form-section {
+    padding: 16px 8px;
+    max-width: 98vw;
+  }
+  .admission-hero {
+    padding: 32px 8px 24px 8px;
+  }
+}
+
+@media (max-width: 700px) {
+  .nav-links {
+    display: none;
+  }
+  .menu-toggle {
+    display: block;
+  }
+  .nav-links.open {
+    display: flex;
+  }
+}
+
+@media (max-width: 600px) {
+  .school-logo-name h1 {
+    font-size: 1.1rem;
+  }
+  .feature-box {
+    width: 98vw;
+    padding: 12px 4px;
+  }
+  .hero-content h1 {
+    font-size: 1.5rem;
+  }
+  .hero-content p {
+    font-size: 1rem;
+  }
+  .about-hero h1, .feature-tab h1, .admission h1 {
+    font-size: 1.2rem;
+  }
+  .main-box, .admission {
+    padding: 12px 4px;
+  }
+  .footer, footer {
+    padding: 8px 2px;
+  }
+  .admission-hero h1 {
+    font-size: 1.5rem;
+  }
+  .admission-hero h2 {
+    font-size: 1rem;
+  }
+  .admission-process h2 {
+    font-size: 1.2rem;
+  }
+  .process-card {
+    width: 98vw;
+    padding: 16px 4px;
+  }
+  .admission-form-section h2 {
+    font-size: 1.1rem;
+  }
+}
